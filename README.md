@@ -1,2 +1,14 @@
 # Java-Projects
-Java programming assignments completed during coursework.
+This repository contains Java assignments completed while studying Computer Programming.
+
+## Topics
+
+- Variables
+- Loops
+- Methods
+- Classes
+- Object-Oriented Programming
+- Arrays
+- File Processing
+
+More projects will be added throughout my coursework.
